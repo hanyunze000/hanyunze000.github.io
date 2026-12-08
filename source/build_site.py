@@ -203,7 +203,9 @@ def render(lang, edition_query=""):
         ("appointments", tr("Research &amp; university service", "研究・学内業務"), cv_rows(p.APPOINTMENTS, lang)),
         ("awards", tr("Fellowships &amp; awards", "奨学金・受賞歴"), cv_rows(p.AWARDS, lang)),
         ("memberships", tr("Academic memberships", "所属学会"), f'<ul class="memberships">{memberships}</ul>'),
-        ("languages", tr("Languages", "語学資格"), f'<p>{escape(local(p.LANGUAGE_QUALIFICATION, lang))}</p>'),
+        ("languages", tr("Qualifications", "資格・段位"),
+         f'<ul><li>{escape(local(p.LANGUAGE_QUALIFICATION, lang))}</li>'
+         f'<li id="taekwondo">{escape(local(p.TAEKWONDO_RANK, lang))}</li></ul>'),
         ("other-experience", tr("Other professional experience", "その他の職歴"), cv_rows(p.OTHER_EXPERIENCE, lang)),
     ]
     background = "".join(f'<section class="cv-group" id="{sid}" aria-labelledby="{sid}-heading">'

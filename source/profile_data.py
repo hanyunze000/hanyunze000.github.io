@@ -207,6 +207,7 @@ MEMBERSHIPS = [
     ("2025", ("Agricultural Economics Society of Japan", "日本農業経済学会")),
 ]
 LANGUAGE_QUALIFICATION = ("Japanese-Language Proficiency Test (JLPT) N1", "日本語能力試験（JLPT）N1")
+TAEKWONDO_RANK = ("Taekwondo black belt, 2nd Dan (Kukkiwon, South Korea)", "テコンドー黒帯二段（韓国・国技院認定）")
 OTHER_EXPERIENCE = [
     (("Aug 2024 – present", "2024年8月 – 現在"),
      ("Contract photographer", "契約フォトグラファー"), ("Visual China Group (VCG)", "Visual China Group（VCG）")),
