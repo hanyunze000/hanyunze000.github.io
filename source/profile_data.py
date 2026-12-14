@@ -110,6 +110,14 @@ WORKING_PAPERS = [
         "id": "land-titling",
         "title": "Land Titling and Property Crime: Evidence from Rural China",
         "authors": [NAME, "Qing Sun"],
+        "meetings": [
+            {
+                "name": ("2027 Annual Conference of the Agricultural Economics Society of Japan", "2027年度日本農業経済学会大会"),
+                "date": ("Mar 2027", "2027年3月"),
+                "note": ("Planned presentation", "報告予定"),
+                "url": "https://www.aesjapan.or.jp/meeting/149495",
+            },
+        ],
     },
     {
         "id": "housing-wealth",
